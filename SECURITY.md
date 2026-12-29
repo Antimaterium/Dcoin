@@ -47,7 +47,7 @@ MELDUNGSPROZESS
 ────────────────────────────────────────────────────────
 ───────
 
-1. **E-Mail senden** an marco.asam@diebasis-bayern.de
+1. **E-Mail senden** an marco.asam@diebasis-bayern.de oder Dcoinplattform@proton.me
 2. **Beschreiben** des Problems (so detailliert wie möglich)
 3. **Beweise** beifügen (Screenshots, Code-Snippets, etc.)
 4. **Warten** auf Bestätigung (innerhalb 48h)
