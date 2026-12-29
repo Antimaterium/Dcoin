@@ -56,7 +56,7 @@ DOKUMENTE
 - [📄 Vollständige Studie (PDF)](STUDIE/D-COIN_STUDIE_DE_v2.1.pdf) Release 09.01.2027
 - [📄 One-Pager (PDF)](One-Pager%20(PDF).pdf) 
 - [📄 English Study (PDF)](STUDIE/D-COIN_STUDY_EN_v2.1.pdf) Release 09.01.2027
-- [❓ FAQ](DOCS/FAQ.md) Release 09.01.2027
+- [❓ FAQ](/FAQ.md)
 - [⚙️ Technische Spezifikationen](DOCS/TECHNICAL_SPECS.md) Release 09.01.2027
 
 ────────────────────────────────────────────────────────
