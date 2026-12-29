@@ -7,7 +7,7 @@ KONTAKT
 **Marco Asam**
 Politischer Initiator, dieBasis-Partei
 
-📧 E-Mail: marco.asam@diebasis-bayern.de
+📧 E-Mail: marco.asam@diebasis-bayern.de / Dcoinplattform@proton.me
 
 ────────────────────────────────────────────────────────
 ───────
