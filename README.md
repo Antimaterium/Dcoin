@@ -54,10 +54,10 @@ DOKUMENTE
 ───────
 
 - [📄 Vollständige Studie (PDF)](STUDIE/D-COIN_STUDIE_DE_v2.1.pdf) Release 09.01.2027
-- [📄 One-Pager (PDF)](ONEPAGER/ONEPAGER_D-Coin_100PROZENT.pdf) Release 09.01.2027
-- [📄 English Study (PDF)](STUDIE/D-COIN_STUDY_EN_v2.1.pdf)
-- [❓ FAQ](DOCS/FAQ.md)
-- [⚙️ Technische Spezifikationen](DOCS/TECHNICAL_SPECS.md)
+- [📄 One-Pager (PDF)](ONEPAGER/ONEPAGER_D-Coin_100PROZENT.pdf) 
+- [📄 English Study (PDF)](STUDIE/D-COIN_STUDY_EN_v2.1.pdf) Release 09.01.2027
+- [❓ FAQ](DOCS/FAQ.md) Release 09.01.2027
+- [⚙️ Technische Spezifikationen](DOCS/TECHNICAL_SPECS.md) Release 09.01.2027
 
 ────────────────────────────────────────────────────────
 ───────
