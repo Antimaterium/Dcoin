@@ -3,11 +3,7 @@ D-COIN & PLATTFORM FÜR DIREKTE DEMOKRATIE
 Eine Blockchain-basierte Plattform für direkte Bürgerbeteiligung 
 und transparente Regierungsführung in Deutschland.
 
-────────────────────────────────────────────────────────
-───────
 ÜBERBLICK
-────────────────────────────────────────────────────────
-───────
 
 **Vision:** Direkte Demokratie ermöglichen – kontinuierlich, sicher, transparent.
 
@@ -16,11 +12,9 @@ und transparente Regierungsführung in Deutschland.
 2. **D-Coin Public** (ERC-20) – Transparente Staatsausgaben
 3. **D-Coin Private** (ERC-777 + ZK-Proofs) – Private Bürgertransaktionen
 
-────────────────────────────────────────────────────────
-───────
+
 STATUS
-────────────────────────────────────────────────────────
-───────
+
 
 | Item | Status |
 |------|--------|
@@ -29,11 +23,9 @@ STATUS
 | GitHub | ✅ Open Source für Community |
 | Entwicklung | ⏳ Pending (abhängig von Adoption) |
 
-────────────────────────────────────────────────────────
-───────
+
 BUDGET
-────────────────────────────────────────────────────────
-───────
+
 
 | Phase | Zeitraum | Budget |
 |-------|----------|--------|
