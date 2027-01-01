@@ -53,9 +53,9 @@ DOKUMENTE
 ────────────────────────────────────────────────────────
 ───────
 
-- [📄 Vollständige Studie (PDF)](/D-Coin%20Studie%20(Whitepaper)%20DE_v2.3.pdf) Release 09.01.2027
+- [📄 Vollständige Studie (PDF)](/D-Coin%20Studie%20(Whitepaper)%20DE_v2.3.pdf) 
 - [📄 One-Pager (PDF)](One-Pager%20(PDF).pdf) 
-- [📄 English Whitepaper (PDF)](/D-Coin_Whitepaper_ENG_v2.3.pdf) Release 09.01.2027
+- [📄 English Whitepaper (PDF)](/D-Coin_Whitepaper_ENG_v2.3.pdf)
 - [❓ FAQ](/FAQ.md)
 - [⚙️ Technische Spezifikationen](/TECHNICAL_SPECS.md)
 
