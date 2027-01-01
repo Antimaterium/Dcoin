@@ -1,6 +1,4 @@
 D-COIN & PLATTFORM FÜR DIREKTE DEMOKRATIE
-────────────────────────────────────────────────────────
-───────
 
 Eine Blockchain-basierte Plattform für direkte Bürgerbeteiligung 
 und transparente Regierungsführung in Deutschland.
