@@ -1,9 +1,9 @@
-D-COIN & PLATTFORM FÜR DIREKTE DEMOKRATIE
+**D-COIN & PLATTFORM FÜR DIREKTE DEMOKRATIE**
 
 Eine Blockchain-basierte Plattform für direkte Bürgerbeteiligung 
 und transparente Regierungsführung in Deutschland.
 
-ÜBERBLICK
+**ÜBERBLICK**
 
 **Vision:** Direkte Demokratie ermöglichen – kontinuierlich, sicher, transparent.
 
@@ -13,7 +13,7 @@ und transparente Regierungsführung in Deutschland.
 3. **D-Coin Private** (ERC-777 + ZK-Proofs) – Private Bürgertransaktionen
 
 
-STATUS
+**STATUS**
 
 
 | Item | Status |
@@ -24,7 +24,7 @@ STATUS
 | Entwicklung | ⏳ Pending (abhängig von Adoption) |
 
 
-BUDGET
+**BUDGET**
 
 
 | Phase | Zeitraum | Budget |
@@ -35,11 +35,9 @@ BUDGET
 | Phase 4: Nationale Einführung | 2029 | €100K-300K |
 | **GESAMT** | **4 Jahre** | **€330K-880K** |
 
-────────────────────────────────────────────────────────
-───────
-DOKUMENTE
-────────────────────────────────────────────────────────
-───────
+
+**DOKUMENTE**
+
 
 - [📄 Vollständige Studie (PDF)](/D-Coin%20Studie%20(Whitepaper)%20DE_v2.3.pdf) 
 - [📄 One-Pager (PDF)](One-Pager%20(PDF).pdf) 
@@ -47,11 +45,9 @@ DOKUMENTE
 - [❓ FAQ](/FAQ.md)
 - [⚙️ Technische Spezifikationen](/TECHNICAL_SPECS.md)
 
-────────────────────────────────────────────────────────
-───────
-LIZENZ & DISCLAIMER
-────────────────────────────────────────────────────────
-───────
+
+**LIZENZ & DISCLAIMER**
+
 
 © 2026 Marco Asam. Alle Rechte vorbehalten.
 
@@ -66,11 +62,9 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/
 - Partei-Initiative (dieBasis Deutschland)
 - Politischer Initiator: Marco Asam
 
-────────────────────────────────────────────────────────
-───────
-KONTAKT
-────────────────────────────────────────────────────────
-───────
+
+**KONTAKT**
+
 
 **Marco Asam**
 Politischer Initiator, dieBasis-Partei
